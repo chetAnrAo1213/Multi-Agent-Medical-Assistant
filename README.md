@@ -64,5 +64,3 @@ The completed report is returned through the Spring Boot application.
 | Model Communication | OpenAI-compatible API |
 
 ---
-
-*Built with Java, Spring Boot, LangChain4j, MedGemma, and vLLM.*
