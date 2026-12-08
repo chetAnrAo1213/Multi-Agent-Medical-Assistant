@@ -1,5 +1,5 @@
 # Multi-Agent-Medical-Assistant
-A multi-agent medical information assistant built with **Java, Spring Boot, LangChain4j, and MedGemma via vLLM **, with Groq GPT-OSS 120B for second-opinion verification. The system combines five agents with an optional GPT-OSS second-opinion mechanism to generate structured medical information reports.
+A multi-agent medical information assistant built with **Java, Spring Boot, LangChain4j, and MedGemma via vLLM**, with Groq GPT-OSS 120B for second-opinion verification. The system combines five agents with an optional GPT-OSS second-opinion mechanism to generate structured medical information reports.
 
 **Disclaimer:** This project is intended for educational and informational purposes. It is not a substitute for professional medical advice, diagnosis, or treatment.
 
