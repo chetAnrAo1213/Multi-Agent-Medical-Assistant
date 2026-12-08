@@ -13,7 +13,7 @@ import org.springframework.context.annotation.Configuration;
 public class ModelConfiguration {
 
     private static final String BASE_URL =
-        "https://candle-stitch-july.ngrok-free.dev/v1";
+        "Add your Free NGROK Url";
 
     private static final String MODEL_NAME =
         "google/medgemma-2-E4B-it";
